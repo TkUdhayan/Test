@@ -1,0 +1,7 @@
+C:\Users\UDHAYAN\source\repos\Testconsole\bin\Debug\Testconsole.exe.config
+C:\Users\UDHAYAN\source\repos\Testconsole\bin\Debug\Testconsole.exe
+C:\Users\UDHAYAN\source\repos\Testconsole\bin\Debug\Testconsole.pdb
+C:\Users\UDHAYAN\source\repos\Testconsole\obj\Debug\Testconsole.csproj.AssemblyReference.cache
+C:\Users\UDHAYAN\source\repos\Testconsole\obj\Debug\Testconsole.csproj.CoreCompileInputs.cache
+C:\Users\UDHAYAN\source\repos\Testconsole\obj\Debug\Testconsole.exe
+C:\Users\UDHAYAN\source\repos\Testconsole\obj\Debug\Testconsole.pdb

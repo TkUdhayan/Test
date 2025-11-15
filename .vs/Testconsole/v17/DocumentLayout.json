@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Core\\Testconsole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|d:\\dot core\\testconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|D:\\Dot Core\\Testconsole\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|D:\\Dot Core\\Testconsole\\interface\\ibooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:interface\\ibooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|D:\\Dot Core\\Testconsole\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|D:\\Dot Core\\Testconsole\\repository\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:repository\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|D:\\Dot Core\\Testconsole\\servics\\bookingservics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:servics\\bookingservics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|D:\\Dot Core\\Testconsole\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{84F99206-038F-4BCE-89CA-0EE4AD38C6A3}|Testconsole.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 314,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-02T08:31:37.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingController.cs",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "Controllers\\BookingController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwCgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:57:54.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bookingservics.cs",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\Servics\\Bookingservics.cs",
+              "RelativeDocumentMoniker": "Servics\\Bookingservics.cs",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\Servics\\Bookingservics.cs",
+              "RelativeToolTip": "Servics\\Bookingservics.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwPQwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:56:18.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\Repository\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\BookingRepository.cs",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\Repository\\BookingRepository.cs",
+              "RelativeToolTip": "Repository\\BookingRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBcAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:48:17.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBooking.cs",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\Interface\\IBooking.cs",
+              "RelativeDocumentMoniker": "Interface\\IBooking.cs",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\Interface\\IBooking.cs",
+              "RelativeToolTip": "Interface\\IBooking.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAMwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:45:41.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:43:13.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Core\\Testconsole\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Dot Core\\Testconsole\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:37:43.095Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
